@@ -1,0 +1,33 @@
+NFSHP2 Track Slots Mod
+Copyright (c) 2026 Mori
+
+This mod is freeware. Its source code is not published.
+
+You may
+  - use it free of charge for personal, non-commercial purposes;
+  - pass on the complete, unmodified release archive free of charge. A link to
+    the release page is preferred, so that people get the latest version.
+
+You may not
+  - sell it, or include it in anything that is sold;
+  - pass on a modified version, or present it as your own work;
+  - remove this file or the third-party license files from the archive.
+
+Disclaimer
+  THE MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+  INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+  PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, THE
+  AUTHOR IS NOT LIABLE FOR ANY DAMAGE THAT RESULTS FROM USING IT, INCLUDING LOST
+  OR CHANGED GAME FILES AND SAVED GAMES. BACK UP YOUR GAME FOLDER AND YOUR SAVED
+  GAMES FIRST.
+
+  This is an unofficial fan project. It is not made, endorsed or supported by
+  Electronic Arts Inc. Need for Speed and Hot Pursuit are trademarks of
+  Electronic Arts Inc. All other names belong to their owners.
+
+  No game files and no tracks are included.
+
+Third-party components keep their own licenses, which apply to them instead of
+this one:
+  DXVK package   DXVK 3.1.1, Mod\dxvk\LICENSE.txt (zlib/libpng)
+  ASI package    Ultimate ASI Loader v9.7.4, ASI Loader\LICENSE.txt (MIT)
