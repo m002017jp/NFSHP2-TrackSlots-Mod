@@ -17,7 +17,7 @@ Pick **ONE** of three packages. They contain the same `trackslots.dll`; only the
 | **DXVK** | `d3d8.dll` + DXVK 3.1.1 (included) | PCs that need DXVK to run the game. Needs Vulkan 1.3 |
 | **ASI** | `scripts\NFSHP2-host.asi` for the Ultimate ASI Loader | players who already use ASI mods |
 
-Already using the [Weather](https://github.com/m002017jp/NFSHP2-Weather-Mod) or [Car Slots](https://github.com/m002017jp/NFSHP2-CarSlots-Mod) mod? Take the package with the same name. If yours is older than Weather 0.9.3.0 or Car Slots 1.0.0.0, copy this package last, so that the newer mod host stays.
+Already using the [Weather](https://github.com/m002017jp/NFSHP2-Weather-Mod) or [Car Slots](https://github.com/m002017jp/NFSHP2-CarSlots-Mod) mod? Take the package with the same name. If yours is Weather 0.9.4.0, Car Slots 1.0.0.0, or older, copy this package last, so that the newer mod host stays.
 
 ---
 
@@ -118,7 +118,7 @@ Leave the settings with `Guard` in their name on: they protect your saved game.
 
 ### Bug reports
 
-While you play, the log stays in memory. It is saved only when the game crashes with an error window. For any other problem, set `Log=1` in `Mod\NFSHP2-host.ini` and play until it happens again. Then open an [Issue](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod/issues) and attach `Mod\NFSHP2-mods.log` (ASI: `scripts\NFSHP2-mods.log`). The log can contain folder names of your PC, so look through it before you post it.
+While you play, no log is written to your disk: it stays in memory and is saved only when the game crashes with an error window. In the DXVK package, DXVK's own log is off as well. For any other problem, set `Log=1` in `Mod\NFSHP2-host.ini` and play until it happens again. Then open an [Issue](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod/issues) and attach `Mod\NFSHP2-mods.log` (ASI: `scripts\NFSHP2-mods.log`). The log can contain folder names of your PC, so look through it before you post it.
 
 ---
 
@@ -135,7 +135,7 @@ While you play, the log stays in memory. It is saved only when the game crashes 
 
 **必要なもの：** `nfshp2.exe` **v2.42 No-CD fixed のみ**、Windows 10 / 11、追加したコース 1 つ以上。
 
-**パッケージ：** 標準版（Standard）はほとんどの方向け、DXVK 版は Vulkan 1.3 が必要、ASI 版は Ultimate ASI Loader 用です。**1 つだけ**選び、混ぜないでください。Weather MOD や Car Slots MOD を使っている場合は、同じ名前のパッケージを選んでください。Weather 0.9.3.0、Car Slots 1.0.0.0 より古い場合は、このパッケージを最後にコピーしてください。
+**パッケージ：** 標準版（Standard）はほとんどの方向け、DXVK 版は Vulkan 1.3 が必要、ASI 版は Ultimate ASI Loader 用です。**1 つだけ**選び、混ぜないでください。Weather MOD や Car Slots MOD を使っている場合は、同じ名前のパッケージを選んでください。Weather 0.9.4.0 以前、Car Slots 1.0.0.0 以前の場合は、このパッケージを最後にコピーしてください。
 
 **インストール：** ゲームを閉じ、標準版・DXVK 版は `d3d8.dll` と `Mod`、ASI 版は `scripts` と `Mod` を `nfshp2.exe` のフォルダーにコピーします。Quick Race → Single Challenge → Track Select で確認できます。詳細は zip 内の `readme.txt` にあります。
 
@@ -143,7 +143,7 @@ While you play, the log stays in memory. It is saved only when the game crashes 
 
 **既知の問題：** 中身が壊れたコースは一覧に出ることがあります／コースの番号を変えると、前の記録は表示されません／日本語の名前は一覧に出せず、フォルダー名になります。
 
-**不具合の報告：** ログはエラーのウィンドウが出て落ちたときだけ保存されます。それ以外の場合は `Mod\NFSHP2-host.ini` を `Log=1` にし、もう一度起きるまで遊んでから、`Mod\NFSHP2-mods.log`（ASI 版は `scripts\NFSHP2-mods.log`）を [Issue](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod/issues) に添付してください。ログには PC のフォルダー名が含まれることがあるので、公開する前に中身を確認してください。
+**不具合の報告：** プレイ中、ログはディスクに書き込みません（DXVK 版の DXVK 自身のログも含む）。ログはエラーのウィンドウが出て落ちたときだけ保存されます。それ以外の場合は `Mod\NFSHP2-host.ini` を `Log=1` にし、もう一度起きるまで遊んでから、`Mod\NFSHP2-mods.log`（ASI 版は `scripts\NFSHP2-mods.log`）を [Issue](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod/issues) に添付してください。ログには PC のフォルダー名が含まれることがあるので、公開する前に中身を確認してください。
 
 ---
 
@@ -160,7 +160,7 @@ While you play, the log stays in memory. It is saved only when the game crashes 
 
 **需求：** 只支援 `nfshp2.exe` **v2.42 No-CD fixed**、Windows 10 / 11、至少一條加入的賽道。
 
-**套件：** 標準版（Standard）適合大多數玩家，DXVK 版需要 Vulkan 1.3，ASI 版給 Ultimate ASI Loader 使用。**只選一種**，不要混用。已經在用 Weather mod 或 Car Slots mod 的話，請選同名套件。如果版本比 Weather 0.9.3.0 或 Car Slots 1.0.0.0 舊，請最後才複製本套件。
+**套件：** 標準版（Standard）適合大多數玩家，DXVK 版需要 Vulkan 1.3，ASI 版給 Ultimate ASI Loader 使用。**只選一種**，不要混用。已經在用 Weather mod 或 Car Slots mod 的話，請選同名套件。如果是 Weather 0.9.4.0、Car Slots 1.0.0.0 或更舊的版本，請最後才複製本套件。
 
 **安裝：** 關閉遊戲，標準版／DXVK 版把 `d3d8.dll` 與 `Mod`、ASI 版把 `scripts` 與 `Mod` 複製到 `nfshp2.exe` 所在的資料夾。到 Quick Race → Single Challenge → Track Select 確認。詳細說明見 zip 內的 `readme.txt`。
 
@@ -168,7 +168,7 @@ While you play, the log stays in memory. It is saved only when the game crashes 
 
 **已知問題：** 內容損壞的賽道仍可能出現在清單／賽道編號改變後，舊紀錄不會顯示／清單無法顯示中文名稱，會改用資料夾名稱。
 
-**回報問題：** 只有遊戲跳出錯誤視窗當掉時才會存下 log。其他問題請先把 `Mod\NFSHP2-host.ini` 的 `Log` 設成 1，玩到問題再次出現，再到 [Issue](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod/issues) 附上 `Mod\NFSHP2-mods.log`（ASI 版是 `scripts\NFSHP2-mods.log`）。log 可能含有你電腦的資料夾名稱，公開之前請先看過內容。
+**回報問題：** 遊玩時不會把 log 寫進硬碟（DXVK 版的 DXVK 自己的 log 也一樣）。只有遊戲跳出錯誤視窗當掉時才會存下 log。其他問題請先把 `Mod\NFSHP2-host.ini` 的 `Log` 設成 1，玩到問題再次出現，再到 [Issue](https://github.com/m002017jp/NFSHP2-TrackSlots-Mod/issues) 附上 `Mod\NFSHP2-mods.log`（ASI 版是 `scripts\NFSHP2-mods.log`）。log 可能含有你電腦的資料夾名稱，公開之前請先看過內容。
 
 ---
 
